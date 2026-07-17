@@ -1,0 +1,364 @@
+*{
+  margin: 0px;
+}
+
+body{
+   background-color:white;
+}
+nav{
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+div img{
+    width: 120px;
+    height: auto;
+    position: relative;
+    left: 30px;
+    /* display: block;  */
+}
+div .marquee{
+    color: white;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+    
+}
+nav li{
+    color: white;
+    list-style: none;
+   
+}
+ul a{
+    color: white;
+    text-decoration: none;
+}
+marquee {
+    color: white;
+    font-size: 40px;
+    width: 700px;
+    position: relative;
+    left: 100px;
+    font-family: 'poppins';
+}
+
+/* search input */
+
+section.search{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+    gap: 15px;
+}
+.search-bar input{
+    width: 700px;
+    height: 50px;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    left: 50px;
+}
+.searching bar{
+    position: relative;
+}
+.icon{
+    position:absolute;
+    font-size: 30px;
+    left: 440px;
+    top: 195px;
+}
+
+/* Video section */
+
+.video video{
+    width: 600px;
+    height:500px;
+    border-radius:20px;
+}
+section.video{
+    display: flex;
+    align-items: center;
+    background:#f5f5f5;
+}
+.text{
+    font-weight: bold;
+    font-size: 50px;
+    line-height:1.1;
+}
+
+/* flagship phone section */
+
+.flagship-phone{
+   background: #050505; 
+    padding: 60px 60px;
+     flex-direction: column;
+     justify-content: center;
+    gap:500px;
+}
+.flagship-heading{
+    color: white;
+   text-align: center;
+margin-bottom: 60px;
+}
+.phone-container{
+    display: flex;
+     justify-content: center;
+    gap: 170px;
+}
+.flagship-phone img{
+    width: 300px;
+}
+ .product-2 img{
+    height: 305px;
+ }
+ .product-3 img{
+    height: 300px;
+ }
+.phone-container a{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+.product-description{
+    text-align: center; 
+}
+/* ==========================
+   Best Seller Section
+========================== */
+
+.Best-seller-phone{
+    background: #f5f5f5;
+    padding: 50px;
+}
+
+.Best-seller-heading{
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.Best-seller-heading h2{
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.Best-seller-heading p{
+    font-size: 18px;
+    color: #555;
+}
+
+.best-seller-phone-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 170px;
+}
+
+.Best-seller-phone img{
+    width: 300px;
+}
+
+.Best-seller-phone h3{
+    text-align: center;
+    margin-top: 15px;
+    font-size: 34px;
+}
+
+.Best-seller-phone p{
+    text-align: center;
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+.Best-seller-phone a{
+    text-decoration: none;
+    color: black;
+}
+.Best-seller-phone .product-1 img{
+    height:300px;
+}
+section.heading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+
+/* Air design  */
+
+.product{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:120px;
+
+    padding:80px 80px;
+}
+.phone-image img{
+    width:420px;
+}
+.phone-details{
+    width:450px;
+}
+.phone-details h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+.phone-details p{
+    font-size:22px;
+    line-height:1.7;
+    color:#555;
+}
+.phone-details ul{
+    margin-top:25px;
+    margin-bottom:35px;
+}
+.phone-details button{
+    padding:15px 40px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background:black;
+    color:white;
+    cursor:pointer;
+
+}
+
+/* login page  */
+
+.login-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:80vh;
+}
+
+.login-box{
+    width:350px;
+    padding:30px;
+    border:2px solid black;
+    border-radius:10px;
+    background:white;
+    text-align:center;
+}
+
+.login-box h2{
+    margin-bottom:25px;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:1px solid black;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+.login-box button{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    background:black;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.login-box p{
+    margin-top:15px;
+}
+
+.login-box a{
+    text-decoration:none;
+    color:black;
+}  
+
+/* footer of home and index  */
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* about us  */
+
+.about-section{
+    width: 80%;
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+}
+
+.about-section h1{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.about-section h2{
+    margin-top: 30px;
+    color: #333;
+}
+
+.about-section p{
+    line-height: 28px;
+    margin-top: 10px;
+    color: #555;
+}
+
+.about-section ul{
+    margin-left: 25px;
+    margin-top: 15px;
+}
+
+.about-section li{
+    margin-bottom: 10px;
+}
+
+/* contact */
+
+.contact-section{
+    width:80%;
+    margin:40px auto;
+    font-family:Arial, sans-serif;
+}
+
+.contact-section h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.contact-section h2{
+    margin-top:30px;
+    color:#333;
+}
+
+.contact-section p{
+    margin-top:10px;
+    line-height:28px;
+    color:#555;
+}
+
+.contact-section ul{
+    margin-left:25px;
+    margin-top:15px;
+}
+
+.contact-section li{
+    margin-bottom:10px;
+}
+/* nav sticky */
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: black;
+}
